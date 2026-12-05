@@ -1,0 +1,29 @@
+name: KiddieXylophone
+options:
+  bundleIdPrefix: com.climatechangewatch
+  deploymentTarget:
+    iOS: "18.0"
+targets:
+  KiddieXylophone:
+    type: application
+    platform: iOS
+    sources: [KiddieXylophone]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.climatechangewatch
+        PRODUCT_NAME: Kiddie Xylophone
+        MARKETING_VERSION: "7.0"
+        CURRENT_PROJECT_VERSION: "4"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown
+        INFOPLIST_KEY_CFBundleDisplayName: Kiddie Xylophone
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.music
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        INFOPLIST_KEY_UIRequiresFullScreen: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: 9HH5H3KSDL
